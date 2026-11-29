@@ -1054,6 +1054,29 @@
           "/auto-earn-engine/": false
         }
       }
+    },
+    {
+      "date": "2026-11-29",
+      "status": "ok",
+      "captured": false,
+      "indexes_checked": [
+        {
+          "index": "CC-MAIN-2026-47",
+          "captures": 0
+        },
+        {
+          "index": "CC-MAIN-2026-43",
+          "captures": 0
+        },
+        {
+          "index": "CC-MAIN-2026-39",
+          "captures": 0
+        }
+      ],
+      "bing": {
+        "status": "unknown",
+        "reason": "bing served a challenge page"
+      }
     }
   ]
 }
