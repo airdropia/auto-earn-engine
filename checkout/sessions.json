@@ -1,10 +1,10 @@
 {
   "balance_usdt": "0.0",
   "created": "2026-10-14T10:30:56Z",
-  "cursor_block": 137813924,
+  "cursor_block": 137862413,
   "last_scan": {
-    "at": "2026-12-06T18:52:08Z",
-    "head_block": 137813924,
+    "at": "2026-12-07T00:55:15Z",
+    "head_block": 137862413,
     "transfers_seen": 0
   },
   "sessions": {
