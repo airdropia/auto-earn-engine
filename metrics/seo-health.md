@@ -1,6 +1,6 @@
 # SEO HEALTH (auto-generated)
 
-_Auto-updated 2026-12-17T11:02:58Z by `pipeline/report_title_uniqueness.py`_
+_Auto-updated 2026-12-18T10:38:24Z by `pipeline/report_title_uniqueness.py`_
 
 | Check | Value |
 |---|---|
