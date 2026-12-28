@@ -1,6 +1,6 @@
 # LIVE HEALTH (auto-generated)
 
-_Auto-updated 2026-12-27T11:14:55Z by `pipeline/sync_state.py` (CI: state-sync workflow). 
+_Auto-updated 2026-12-28T13:21:36Z by `pipeline/sync_state.py` (CI: state-sync workflow). 
 Do not hand-edit; next run overwrites._
 
 | Check | Value |
